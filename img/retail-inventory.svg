@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" fill="none">
+  <rect x="26" y="24" width="424" height="218" rx="14" fill="#F8FBF9" stroke="#E2ECE6" stroke-width="2"/>
+  <path d="M26 61h424" stroke="#E2ECE6" stroke-width="2"/>
+  <circle cx="49" cy="43" r="4" fill="#D6E8DD"/>
+  <circle cx="64" cy="43" r="4" fill="#D6E8DD"/>
+  <circle cx="79" cy="43" r="4" fill="#D6E8DD"/>
+  <rect x="50" y="82" width="124" height="60" rx="8" fill="#fff" stroke="#E7EEE9"/>
+  <rect x="64" y="96" width="40" height="5" rx="2.5" fill="#A4B5AA"/>
+  <rect x="64" y="111" width="70" height="13" rx="4" fill="#DDEFE4"/>
+  <rect x="188" y="82" width="124" height="60" rx="8" fill="#fff" stroke="#E7EEE9"/>
+  <rect x="202" y="96" width="44" height="5" rx="2.5" fill="#A4B5AA"/>
+  <rect x="202" y="111" width="61" height="13" rx="4" fill="#E8EEF3"/>
+  <rect x="326" y="82" width="100" height="60" rx="8" fill="#fff" stroke="#E7EEE9"/>
+  <rect x="340" y="96" width="42" height="5" rx="2.5" fill="#A4B5AA"/>
+  <rect x="340" y="111" width="51" height="13" rx="4" fill="#F8ECD4"/>
+  <rect x="50" y="158" width="376" height="64" rx="8" fill="#fff" stroke="#E7EEE9"/>
+  <path d="M66 207h343" stroke="#E9EFEB" stroke-width="2"/>
+  <path d="M66 192h343M66 177h343" stroke="#F0F4F1" stroke-width="2"/>
+  <path d="m79 198 47-12 44 5 45-19 47 10 46-24 47 8 44-15" stroke="#16845C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="399" cy="151" r="5" fill="#16845C"/>
+  <rect x="490" y="98" width="92" height="76" rx="8" fill="#E8F4EC"/>
+  <path d="m490 119 46-24 46 24-46 24-46-24Z" fill="#B8DCC4"/>
+  <path d="M490 119v44l46 24v-44l-46-24Z" fill="#D3EBDD"/>
+  <path d="M582 119v44l-46 24v-44l46-24Z" fill="#A8D0B5"/>
+  <path d="M536 143v44" stroke="#fff" stroke-width="2" opacity=".8"/>
+  <rect x="520" y="186" width="72" height="58" rx="7" fill="#F7F1E4"/>
+  <path d="m520 202 36-19 36 19-36 19-36-19Z" fill="#E8D8B5"/>
+  <path d="M520 202v28l36 19v-28l-36-19Z" fill="#F1E6D0"/>
+  <path d="M592 202v28l-36 19v-28l36-19Z" fill="#D9C59C"/>
+  <path d="M556 221v28" stroke="#fff" stroke-width="2" opacity=".8"/>
+  <circle cx="554" cy="75" r="7" fill="#DDF0E3"/>
+  <circle cx="574" cy="75" r="4" fill="#A8D0B5"/>
+</svg>
