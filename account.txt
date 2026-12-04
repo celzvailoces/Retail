@@ -1,0 +1,38 @@
+RetailHubPh account reminder
+============================
+
+This file is intentionally a guide, not a password list. Do not put passwords,
+password hashes, recovery codes, or database credentials here. This project
+folder is served by Apache, so files in it may be publicly downloadable.
+
+Accounts listed in the included sample database (may be outdated)
+- Owner/admin: celsovailoces@zppsu.edu.ph 
+              pass-admin123
+- Staff: delacruz@gmail.com, villagracia@gmail.com
+- Customer: customer1@example.test
+
+Store owner / administrator
+- Sign in with the email used during first-run registration.
+- The first registered app user is the administrator.
+- There is no shared default app password. Passwords cannot be recovered from
+  the database because it stores password hashes.
+
+Cashier / staff
+- Created and managed by an administrator under Team access.
+- Sign in through cashier.php using the email and password assigned by the
+  administrator.
+- If forgotten, ask an administrator to reset the password under Team access.
+
+Customer
+- Sign in through customer.php using the email used to register.
+- Customers can change their password while signed in. An administrator can
+  manage customer logins from Customers.
+
+Database account
+- A default local XAMPP setup uses MySQL user root with a blank password.
+- This is not an app login. Check config.php for the database settings in use;
+  never publish production database credentials.
+
+If you forget an account email, check the relevant user list in Team access or
+Customers after signing in as an administrator. The sample SQL dumps may show
+old accounts and are not guaranteed to match the live database.
