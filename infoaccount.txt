@@ -6,8 +6,7 @@ password hashes, recovery codes, or database credentials here. This project
 folder is served by Apache, so files in it may be publicly downloadable.
 
 Accounts listed in the included sample database (may be outdated)
-- Owner/admin: celsovailoces@zppsu.edu.ph 
-              pass-admin123
+- Owner/admin: celsovailoces@zppsu.edu.ph,admin123
 - Staff: delacruz@gmail.com, villagracia@gmail.com
 - Customer: customer1@example.test
 
